@@ -1,9 +1,6 @@
 import { Request, Response } from "express";
 import Cart from "../models/Cart";
-export const addToCart = async (
-  req: Request,
-  res: Response
-) => {
+export const addToCart = async (req: Request,res: Response) => {
   try {
     const {
       userId,
